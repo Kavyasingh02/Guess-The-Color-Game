@@ -1,0 +1,14 @@
+   body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .option {
+        height: 80px;
+        width: 80px;
+        margin: 5px;
+        border-radius: 8px;
+    }
+    #option-container{
+        display: grid;
+        grid-template-columns: repeat(3,0fr);
+    }
